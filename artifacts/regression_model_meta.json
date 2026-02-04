@@ -1,0 +1,213 @@
+{
+  "run": {
+    "run_id": "4eed5400-4482-4655-8291-8fdb28558e50",
+    "created_at_utc": "2026-02-02T18:40:36.311229+00:00",
+    "python_version": "3.10.12",
+    "platform": "Linux-6.8.0-1021-aws-x86_64-with-glibc2.35",
+    "sklearn_version": "1.7.2",
+    "pandas_version": "2.3.3",
+    "numpy_version": "2.2.6"
+  },
+  "data": {
+    "features_train_csv_path": "/home/ubuntu/ExamenBloc2/data/features/regression_employees_features_train.csv",
+    "features_test_csv_path": "/home/ubuntu/ExamenBloc2/data/features/regression_employees_features_test.csv",
+    "n_rows_total_train": 38349,
+    "n_rows_total_test": 9588,
+    "n_rows_total": 47937,
+    "n_features": 63,
+    "feature_names": [
+      "employees_personal_age",
+      "employees_company_num_employees",
+      "employees_job_performance_score",
+      "employees_experience_experience_years",
+      "employees_experience_has_certifications",
+      "employees_experience_work_hours_per_week",
+      "employees_experience_projects_completed",
+      "employees_personal_country_Austria",
+      "employees_personal_country_Azerbaijan",
+      "employees_personal_country_Belgium",
+      "employees_personal_country_Bulgaria",
+      "employees_personal_country_Croatia",
+      "employees_personal_country_Cyprus",
+      "employees_personal_country_Czech Republic",
+      "employees_personal_country_Denmark",
+      "employees_personal_country_Estonia",
+      "employees_personal_country_Finland",
+      "employees_personal_country_France",
+      "employees_personal_country_Georgia",
+      "employees_personal_country_Germany",
+      "employees_personal_country_Greece",
+      "employees_personal_country_Hungary",
+      "employees_personal_country_Iceland",
+      "employees_personal_country_Ireland",
+      "employees_personal_country_Italy",
+      "employees_personal_country_Kazakhstan",
+      "employees_personal_country_Lithuania",
+      "employees_personal_country_Luxembourg",
+      "employees_personal_country_Malta",
+      "employees_personal_country_Moldova",
+      "employees_personal_country_Netherlands",
+      "employees_personal_country_Norway",
+      "employees_personal_country_Poland",
+      "employees_personal_country_Portugal",
+      "employees_personal_country_Russia",
+      "employees_personal_country_Serbia",
+      "employees_personal_country_Slovenia",
+      "employees_personal_country_Spain",
+      "employees_personal_country_Sweden",
+      "employees_personal_country_Switzerland",
+      "employees_personal_country_Turkey",
+      "employees_personal_country_United Kingdom",
+      "employees_personal_gender_M",
+      "employees_personal_marital_status_Married",
+      "employees_personal_marital_status_Single",
+      "employees_company_name_Apple",
+      "employees_company_name_Facebook",
+      "employees_company_name_Google",
+      "employees_company_name_Microsoft",
+      "employees_company_main_area_of_expertise_E-commerce, Cloud Computing",
+      "employees_company_main_area_of_expertise_Social Media, Technology",
+      "employees_company_main_area_of_expertise_Software, Cloud Computing",
+      "employees_company_main_area_of_expertise_Technology, Internet Services",
+      "employees_job_department_Finance",
+      "employees_job_department_HR",
+      "employees_job_department_Marketing",
+      "employees_job_department_Sales",
+      "employees_job_department_Support",
+      "employees_job_position_level_Mid",
+      "employees_job_position_level_Senior",
+      "employees_experience_education_level_High School",
+      "employees_experience_education_level_Master's",
+      "employees_experience_education_level_PhD"
+    ],
+    "target_name": "employees_job_salary",
+    "split": {
+      "test_size": 0.2,
+      "random_state": 42,
+      "train_rows": 38349,
+      "test_rows": 9588
+    },
+    "target_summary_total": {
+      "mean": 78286.5010326053,
+      "std": 9157.943663011492,
+      "min": 54000.0,
+      "max": 123000.0
+    },
+    "target_summary_test": {
+      "mean": 78168.43971631206,
+      "std": 9154.657686936725,
+      "min": 55000.0,
+      "max": 123000.0
+    }
+  },
+  "model": {
+    "artifact_model_path": "/home/ubuntu/ExamenBloc2/artifacts/regression_model.joblib",
+    "type": "sklearn.linear_model._base.LinearRegression",
+    "params": {
+      "copy_X": true,
+      "fit_intercept": true,
+      "n_jobs": null,
+      "positive": false,
+      "tol": 1e-06
+    }
+  },
+  "metrics": {
+    "mae": 3082.8407554158325,
+    "mse": 15579926.38344813,
+    "rmse": 3947.141545909917,
+    "r2": 0.8140798419738544,
+    "mape": 0.03965316674657626
+  },
+  "residuals": {
+    "mean": -65.44234900818134,
+    "std": 3946.5990019768187,
+    "min": -24614.78796184098,
+    "max": 24440.376071507853
+  },
+  "interpretability": {
+    "top_positive_coefs": [
+      {
+        "feature": "employees_job_position_level_Senior",
+        "coef": 7080.518622112041
+      },
+      {
+        "feature": "employees_job_performance_score",
+        "coef": 5823.826067426317
+      },
+      {
+        "feature": "employees_experience_experience_years",
+        "coef": 4633.793943227957
+      },
+      {
+        "feature": "employees_job_position_level_Mid",
+        "coef": 3594.303956499808
+      },
+      {
+        "feature": "employees_personal_gender_M",
+        "coef": 3594.053856121535
+      },
+      {
+        "feature": "employees_experience_has_certifications",
+        "coef": 1051.8324901969304
+      },
+      {
+        "feature": "employees_personal_country_Cyprus",
+        "coef": 961.7649528327984
+      },
+      {
+        "feature": "employees_company_name_Apple",
+        "coef": 738.9868846603936
+      },
+      {
+        "feature": "employees_experience_work_hours_per_week",
+        "coef": 162.79356557103574
+      },
+      {
+        "feature": "employees_company_main_area_of_expertise_Technology, Internet Services",
+        "coef": 87.53122837142993
+      }
+    ],
+    "top_negative_coefs": [
+      {
+        "feature": "employees_personal_country_Azerbaijan",
+        "coef": -339.0805408843107
+      },
+      {
+        "feature": "employees_company_main_area_of_expertise_Social Media, Technology",
+        "coef": -342.0092601542456
+      },
+      {
+        "feature": "employees_company_name_Facebook",
+        "coef": -342.0092601542465
+      },
+      {
+        "feature": "employees_company_main_area_of_expertise_Software, Cloud Computing",
+        "coef": -382.8195467313434
+      },
+      {
+        "feature": "employees_company_name_Microsoft",
+        "coef": -382.8195467313435
+      },
+      {
+        "feature": "employees_personal_country_Georgia",
+        "coef": -452.34043007090577
+      },
+      {
+        "feature": "employees_personal_country_Sweden",
+        "coef": -452.6536060856711
+      },
+      {
+        "feature": "employees_personal_country_Estonia",
+        "coef": -517.9671383537911
+      },
+      {
+        "feature": "employees_personal_country_Iceland",
+        "coef": -752.3885240240579
+      },
+      {
+        "feature": "employees_personal_country_Luxembourg",
+        "coef": -861.428722815362
+      }
+    ]
+  }
+}
