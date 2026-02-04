@@ -5,6 +5,31 @@ Script d'ingestion (load) des données nettoyées dans une base SQL via SQLAlche
 ✅ IMPORTANT (pour Kafka) :
 - Ce fichier expose une fonction réutilisable : ingest_clean_dataframe(df, engine=...)
 - L'ingestion à partir d'un CSV est dans main() (donc pas exécutée à l'import)
+
+employees_id                                string[python]
+employees_personal.first_name               string[python]
+employees_personal.last_name                string[python]
+employees_personal.email                    string[python]
+employees_personal.country                        category
+employees_personal.age                               Int64
+employees_personal.gender                         category
+employees_personal.marital_status                 category
+employees_company.name                            category
+employees_company.num_employees             string[python]
+employees_company.benefits                          object
+employees_company.main_area_of_expertise            object
+employees_company.headquarters                      object
+employees_job.salary                               float64
+employees_job.department                          category
+employees_job.join_date                     datetime64[ns]
+employees_job.position_level                      category
+employees_job.performance_score                    float64
+employees_job.last_promotion_date           datetime64[ns]
+employees_experience.experience_years                Int64
+employees_experience.has_certifications            boolean
+employees_experience.education_level              category
+employees_experience.work_hours_per_week             Int64
+employees_experience.projects_completed              Int64
 """
 
 import pandas as pd
@@ -59,6 +84,8 @@ def ingest_clean_dataframe(df: pd.DataFrame, engine=None) -> dict:
         with SessionLocal() as session:
             with session.begin():
                 for row in df.itertuples(index=False):
+                    # imprimer l'identifiant de l'employé en cours de traitement
+                    print(f"Processing employee ID: {getattr(row, 'employees_id', None)}")
                     employee = Employee(
                         employees_id=none_if_nan(getattr(row, "employees_id")),
                         employees_personal_first_name=none_if_nan(getattr(row, "employees_personal_first_name")),

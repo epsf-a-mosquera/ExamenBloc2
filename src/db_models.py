@@ -64,7 +64,7 @@ class Employee(Base):
     employees_job_position_level = Column(String(20), nullable=True)
     employees_job_performance_score = Column(Float, nullable=True)
     employees_job_last_promotion_date = Column(DateTime, nullable=True)
-
+    
     employees_experience_experience_years = Column(Integer, nullable=True)
     employees_experience_has_certifications = Column(Boolean, nullable=True)
     employees_experience_education_level = Column(String(30), nullable=True)
